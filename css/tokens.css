@@ -1,0 +1,36 @@
+/* Меняйте цвета, шрифты и скругления здесь */
+:root {
+  --bg-canvas: #0b0f17;
+  --bg-rail: #080b12;
+  --bg-panel: #111827;
+  --bg-elevated: #1a2335;
+  --bg-hover: #222e45;
+  --bg-msg-in: #182234;
+  --bg-msg-out: #2563eb;
+  --accent: #3b82f6;
+  --accent-soft: rgba(59, 130, 246, 0.16);
+  --ok: #22c55e;
+  --danger: #ef4444;
+  --text-main: #f3f4f6;
+  --text-muted: #94a3b8;
+  --border: rgba(148, 163, 184, 0.14);
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --rail-width: 76px;
+  --sidebar-width: 320px;
+  --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+:root[data-theme="light"] {
+  --bg-canvas: #eef2f7;
+  --bg-rail: #e2e8f0;
+  --bg-panel: #ffffff;
+  --bg-elevated: #f1f5f9;
+  --bg-hover: #e2e8f0;
+  --bg-msg-in: #f1f5f9;
+  --bg-msg-out: #2563eb;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --border: rgba(15, 23, 42, 0.1);
+}
